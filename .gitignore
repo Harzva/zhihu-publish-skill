@@ -1,0 +1,5 @@
+.DS_Store
+debug-*.png
+node_modules/
+cookies.json
+config.json
