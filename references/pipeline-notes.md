@@ -1,5 +1,7 @@
 ## Pipeline Notes
 
+- This export repository carries the skill contract and workflow notes, not the live browser-automation scripts themselves.
+- The target workspace is expected to provide the actual `wemedia/zhihu/*.js` toolchain plus local cookies and article assets.
 - `webpage-screenshot-md`: captures webpage sections and inserts image references into Markdown drafts.
 - `html-card-to-png`: renders small article graphics from HTML/CSS when Mermaid is unavailable or too loose.
 - `publish_article_text.js`: stable baseline for current Zhihu editor selectors.
@@ -30,6 +32,13 @@ For a polished Zhihu article workflow, use the skills in this order:
   `https://zhuanlan.zhihu.com/p/2025288497372643675`
 
 Use this pair as the reference example for layout, image spacing, and overwrite-in-place workflow.
+
+## Runtime Constraints
+
+- Zhihu may trigger human verification even with stealth tooling.
+- Headless mode is often less reliable than headful browser automation.
+- Server-side runs may need `xvfb-run` to provide a virtual display.
+- Cookies are environment-specific and should be treated as local secrets.
 
 ## Missing But Useful Future Skills
 
